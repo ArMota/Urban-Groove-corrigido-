@@ -1,0 +1,251 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#FFF8F0;
+    font-family:Arial,sans-serif;
+}
+
+/* HEADER */
+
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 8%;
+    background:#fff3e6;
+    box-shadow:0 2px 10px rgba(0,0,0,.08);
+}
+
+.NMLOGO{
+    color:#E57373;
+    font-family:"Notable",sans-serif;
+}
+
+.allcaps{
+    font-family:"Sedgwick Ave Display",cursive;
+    font-size:13px;
+    color:#301300;
+}
+
+nav{
+    display:flex;
+    gap:25px;
+}
+
+nav a{
+    text-decoration:none;
+    color:#301300;
+    font-family:"Sedgwick Ave Display",cursive;
+}
+
+nav a:hover{
+    color:#E57373;
+}
+
+/* BANNER */
+
+.banner{
+
+    text-align:center;
+
+    padding:100px 20px;
+
+    background:
+    linear-gradient(
+    135deg,
+    #E57373,
+    #90C695,
+    #F9C74F
+    );
+}
+
+.banner h1{
+
+    color:white;
+
+    font-family:"Notable",sans-serif;
+
+    font-size:50px;
+
+    margin-bottom:20px;
+}
+
+.banner p{
+
+    color:white;
+
+    font-size:22px;
+}
+
+/* HISTÓRIA */
+
+.historia{
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+    gap:50px;
+
+    padding:80px 10%;
+}
+
+.texto{
+    flex:1;
+}
+
+.texto h2{
+    margin-bottom:20px;
+    color:#E57373;
+}
+
+.texto p{
+    margin-bottom:20px;
+    line-height:1.8;
+}
+
+.imagem{
+    flex:1;
+}
+
+.imagem img{
+    width:100%;
+    border-radius:15px;
+}
+
+/* VALORES */
+
+.missao{
+
+    background:#fff3e6;
+
+    padding:80px 10%;
+
+    text-align:center;
+}
+
+.missao h2{
+    margin-bottom:50px;
+}
+
+.valores{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(3,1fr);
+
+    gap:30px;
+}
+
+.valor{
+
+    background:white;
+
+    padding:30px;
+
+    border-radius:15px;
+
+    box-shadow:0 4px 10px rgba(0,0,0,.08);
+}
+
+.valor span{
+    font-size:40px;
+}
+
+.valor h3{
+    margin:15px 0;
+}
+
+/* NÚMEROS */
+
+.numeros{
+
+    padding:80px 10%;
+
+    text-align:center;
+}
+
+.dados{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(4,1fr);
+
+    gap:30px;
+
+    margin-top:40px;
+}
+
+.dados h3{
+
+    color:#E57373;
+
+    font-size:40px;
+}
+
+/* FOOTER */
+
+footer{
+
+    background:#efe5d7;
+
+    padding:50px 10%;
+}
+
+.footer-grid{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(4,1fr);
+
+    gap:40px;
+}
+
+.footer-grid h4{
+    margin-bottom:10px;
+}
+
+.footer-grid p{
+    margin-bottom:8px;
+}
+
+/* RESPONSIVO */
+
+@media(max-width:900px){
+
+    header{
+        flex-direction:column;
+        gap:20px;
+    }
+
+    nav{
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+    .historia{
+        flex-direction:column;
+    }
+
+    .valores{
+        grid-template-columns:1fr;
+    }
+
+    .dados{
+        grid-template-columns:1fr 1fr;
+    }
+
+    .footer-grid{
+        grid-template-columns:1fr;
+    }
+
+}

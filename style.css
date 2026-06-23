@@ -1,0 +1,322 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#FFF8F0;
+    font-family:Arial,sans-serif;
+}
+
+/* HEADER */
+
+header{
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:15px 8%;
+
+    background:#fff3e6;
+
+    position:sticky;
+    top:0;
+
+    z-index:1000;
+
+    box-shadow:0 2px 10px rgba(0,0,0,0.08);
+}
+
+.NMLOGO{
+    color:#E57373;
+    font-family:"Notable",sans-serif;
+}
+
+.allcaps{
+    font-family:"Sedgwick Ave Display",cursive;
+    font-size:13px;
+    color:#301300;
+}
+
+nav{
+    display:flex;
+    gap:25px;
+}
+
+nav a{
+
+    text-decoration:none;
+
+    color:#301300;
+
+    font-family:"Sedgwick Ave Display",cursive;
+
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#E57373;
+}
+
+/* HERO */
+
+.hero{
+
+    min-height:80vh;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+
+    text-align:center;
+
+    background:
+    linear-gradient(
+    135deg,
+    #E57373,
+    #90C695,
+    #F9C74F
+    );
+}
+
+.hero h1{
+
+    color:white;
+
+    font-size:60px;
+
+    font-family:"Notable",sans-serif;
+
+    margin-bottom:20px;
+}
+
+.hero p{
+
+    color:white;
+
+    font-size:22px;
+
+    margin-bottom:15px;
+}
+
+/* BOTÕES */
+
+.botoes{
+    margin-top:30px;
+}
+
+.btn-primary{
+
+    background:white;
+
+    color:#E57373;
+
+    text-decoration:none;
+
+    padding-top: 50px;
+
+    padding:14px 25px;
+
+    border-radius:10px;
+
+    margin-right:10px;
+
+    font-family:"Sedgwick Ave Display",cursive;
+}
+
+.btn-secondary{
+
+    border:2px solid white;
+
+    color:white;
+
+    text-decoration:none;
+
+    padding:14px 25px;
+
+    border-radius:10px;
+
+    font-family:"Sedgwick Ave Display",cursive;
+}
+
+/* BENEFICIOS */
+
+.beneficios{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(4,1fr);
+
+    gap:30px;
+
+    padding:60px 10%;
+
+    background:#fff3e6;
+}
+
+.beneficio{
+    text-align:center;
+}
+
+.beneficio span{
+    font-size:40px;
+}
+
+/* PRODUTOS */
+
+.produtos{
+
+    padding:80px 10%;
+
+    text-align:center;
+}
+
+.cards{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(280px,1fr));
+
+    gap:30px;
+
+    margin-top:40px;
+}
+
+.card{
+
+    background:white;
+
+    border-radius:15px;
+
+    overflow:hidden;
+
+    box-shadow:0 4px 12px rgba(0,0,0,.1);
+}
+
+.card img{
+
+    width:100%;
+
+    height:300px;
+
+    object-fit:cover;
+}
+
+.card-body{
+    padding:20px;
+}
+
+.preco{
+    color:#E57373;
+    font-weight:bold;
+}
+
+.centro{
+    margin-top:40px;
+}
+
+/* PROMOÇÃO */
+
+.promocao{
+
+
+    text-align:center;
+
+    padding:80px;
+
+    background:
+    linear-gradient(
+    90deg,
+    rgba(229,115,115,.15),
+    rgba(144,198,149,.15),
+    rgba(249,199,79,.15)
+    );
+} 
+
+/* PORQUE */
+
+.porque{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    gap:50px;
+
+    padding:80px 10%;
+}
+
+.porque img{
+
+    width:450px;
+
+    border-radius:15px;
+}
+
+.porque li{
+
+    margin:15px 0;
+
+    list-style:none;
+}
+
+/* FOOTER */
+
+footer{
+
+    background:#efe5d7;
+
+    padding:50px 10%;
+}
+
+.footer-grid{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(4,1fr);
+
+    gap:40px;
+}
+
+/* RESPONSIVO */
+
+@media(max-width:900px){
+
+    header{
+        flex-direction:column;
+        gap:20px;
+    }
+
+    nav{
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+    .beneficios{
+        grid-template-columns:1fr 1fr;
+    }
+
+    .porque{
+        flex-direction:column;
+    }
+
+    .porque img{
+        width:100%;
+    }
+
+    .footer-grid{
+        grid-template-columns:1fr;
+    }
+
+    .hero h1{
+        font-size:40px;
+    }
+}

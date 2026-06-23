@@ -1,0 +1,214 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#FFF8F0;
+    font-family:Arial,sans-serif;
+}
+
+/* HEADER */
+
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 8%;
+    background:#fff3e6;
+}
+
+.NMLOGO{
+    color:#E57373;
+    font-family:"Notable",sans-serif;
+}
+
+.allcaps{
+    font-family:"Sedgwick Ave Display",cursive;
+    font-size:13px;
+    color:#301300;
+}
+
+nav{
+    display:flex;
+    gap:25px;
+}
+
+nav a{
+    text-decoration:none;
+    color:#301300;
+    font-family:"Sedgwick Ave Display",cursive;
+}
+
+nav a:hover,
+.ativo{
+    color:#E57373;
+}
+
+/* MAIN */
+
+main{
+    width:80%;
+    margin:auto;
+    min-height:70vh;
+}
+
+.titulo{
+    text-align:center;
+    padding:50px 0;
+}
+
+.titulo h1{
+    font-family:"Notable",sans-serif;
+    font-size:48px;
+    margin-bottom:10px;
+}
+
+.titulo p{
+    color:#8a5a44;
+}
+
+/* PEDIDOS */
+
+.pedidos{
+    margin-bottom:60px;
+}
+
+.pedido{
+
+    background:white;
+
+    border:1px solid #e7d4c0;
+
+    border-radius:10px;
+
+    margin-bottom:20px;
+
+    overflow:hidden;
+}
+
+summary{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:20px;
+
+    cursor:pointer;
+
+    list-style:none;
+}
+
+summary::-webkit-details-marker{
+    display:none;
+}
+
+summary h3{
+    margin-bottom:5px;
+}
+
+summary span{
+    font-size:14px;
+}
+
+.pedido-info{
+
+    padding:20px;
+
+    border-top:1px solid #eee;
+
+    background:#faf8f5;
+}
+
+.pedido-info p{
+    margin-bottom:10px;
+}
+
+/* STATUS */
+
+.status{
+
+    padding:8px 15px;
+
+    border-radius:20px;
+
+    font-size:13px;
+
+    font-weight:bold;
+}
+
+.entregue{
+    background:#d4f5d8;
+    color:#2e7d32;
+}
+
+.enviado{
+    background:#dbeafe;
+    color:#1565c0;
+}
+
+.processamento{
+    background:#ffe4e6;
+    color:#d32f2f;
+}
+
+/* FOOTER */
+
+footer{
+
+    background:#efe5d7;
+
+    padding:50px 10%;
+}
+
+.footer-grid{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(4,1fr);
+
+    gap:40px;
+}
+
+.footer-grid h4{
+    margin-bottom:10px;
+}
+
+.footer-grid p{
+    margin-bottom:8px;
+}
+
+/* RESPONSIVO */
+
+@media(max-width:900px){
+
+    header{
+        flex-direction:column;
+        gap:20px;
+    }
+
+    nav{
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+    main{
+        width:95%;
+    }
+
+    summary{
+        flex-direction:column;
+        align-items:flex-start;
+        gap:10px;
+    }
+
+    .footer-grid{
+        grid-template-columns:1fr;
+    }
+
+}
